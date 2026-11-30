@@ -1,0 +1,128 @@
+[
+  {
+    "id": "1",
+    "nombre": "Auriculares Inalámbricos",
+    "categoria": "audio",
+    "precio": 45000,
+    "stock": 12,
+    "descripcion": "Auriculares Bluetooth con estuche de carga y hasta 24 horas de batería.",
+    "imagen": "/img/producto-1.svg"
+  },
+  {
+    "id": "2",
+    "nombre": "Parlante Portátil",
+    "categoria": "audio",
+    "precio": 38000,
+    "stock": 8,
+    "descripcion": "Parlante compacto resistente a salpicaduras, ideal para exteriores.",
+    "imagen": "/img/producto-2.svg"
+  },
+  {
+    "id": "3",
+    "nombre": "Micrófono USB",
+    "categoria": "audio",
+    "precio": 52000,
+    "stock": 6,
+    "descripcion": "Micrófono de condensador para clases, reuniones y streaming.",
+    "imagen": "/img/producto-3.svg"
+  },
+  {
+    "id": "4",
+    "nombre": "Teclado Mecánico",
+    "categoria": "perifericos",
+    "precio": 67000,
+    "stock": 10,
+    "descripcion": "Teclado mecánico compacto con retroiluminación.",
+    "imagen": "/img/producto-4.svg"
+  },
+  {
+    "id": "5",
+    "nombre": "Mouse Ergonómico",
+    "categoria": "perifericos",
+    "precio": 23000,
+    "stock": 20,
+    "descripcion": "Mouse inalámbrico de diseño ergonómico y sensor de precisión.",
+    "imagen": "/img/producto-5.svg"
+  },
+  {
+    "id": "6",
+    "nombre": "Webcam Full HD",
+    "categoria": "perifericos",
+    "precio": 41000,
+    "stock": 7,
+    "descripcion": "Cámara web 1080p con micrófono integrado.",
+    "imagen": "/img/producto-6.svg"
+  },
+  {
+    "id": "7",
+    "nombre": "Monitor 24 pulgadas",
+    "categoria": "pantallas",
+    "precio": 189000,
+    "stock": 5,
+    "descripcion": "Monitor Full HD con panel IPS y bordes finos.",
+    "imagen": "/img/producto-7.svg"
+  },
+  {
+    "id": "8",
+    "nombre": "Tablet 10 pulgadas",
+    "categoria": "pantallas",
+    "precio": 215000,
+    "stock": 4,
+    "descripcion": "Tablet liviana para estudiar, leer y ver contenido.",
+    "imagen": "/img/producto-8.svg"
+  },
+  {
+    "id": "9",
+    "nombre": "Smartwatch",
+    "categoria": "accesorios",
+    "precio": 74000,
+    "stock": 15,
+    "descripcion": "Reloj inteligente con monitor de actividad y notificaciones.",
+    "imagen": "/img/producto-9.svg"
+  },
+  {
+    "id": "10",
+    "nombre": "Cargador Rápido",
+    "categoria": "accesorios",
+    "precio": 18000,
+    "stock": 30,
+    "descripcion": "Cargador USB-C de carga rápida.",
+    "imagen": "/img/producto-10.svg"
+  },
+  {
+    "id": "11",
+    "nombre": "Mochila para Notebook",
+    "categoria": "accesorios",
+    "precio": 35000,
+    "stock": 14,
+    "descripcion": "Mochila acolchada para notebooks de hasta 15,6 pulgadas.",
+    "imagen": "/img/producto-11.svg"
+  },
+  {
+    "id": "12",
+    "nombre": "Disco SSD Externo",
+    "categoria": "almacenamiento",
+    "precio": 98000,
+    "stock": 9,
+    "descripcion": "Unidad de estado sólido de 1 TB, rápida y de bolsillo.",
+    "imagen": "/img/producto-12.svg"
+  },
+  {
+    "id": "13",
+    "nombre": "Pendrive 128 GB",
+    "categoria": "almacenamiento",
+    "precio": 14000,
+    "stock": 40,
+    "descripcion": "Memoria USB 3.0 de 128 GB.",
+    "imagen": "/img/producto-13.svg"
+  },
+  {
+    "id": "14",
+    "nombre": "Tarjeta microSD 256 GB",
+    "categoria": "almacenamiento",
+    "precio": 29000,
+    "stock": 25,
+    "descripcion": "Tarjeta de memoria con adaptador incluido.",
+    "imagen": "/img/producto-14.svg"
+  }
+]

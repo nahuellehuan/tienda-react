@@ -2,8 +2,8 @@
 
 Tienda online de tecnología hecha con React. Proyecto final del cuatrimestre.
 
-- **Sitio publicado:** _pegar URL de Vercel o Netlify_
-- **Repositorio:** _pegar URL de GitHub_
+- **Sitio publicado:** https://tienda-react-pearl.vercel.app
+- **Repositorio:** https://github.com/nahuellehuan/tienda-react
 
 ## Funcionalidades
 
